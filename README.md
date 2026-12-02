@@ -1,6 +1,6 @@
 # US case law: The federal district courts of the Fourth Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Fourth Circuit, United States, which global-law reads at `united-states/ca4-district/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Fourth Circuit, United States, which global-law reads at `united-states/federal/ca4-district/caselaw/`.
 
 Every published opinion of the federal district courts of the Fourth Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 33,623 decisions from 1791-06-01 to the end of the source (F. Supp., F. Supp. 2d, F., F. Supp. 3d, F.R.D., B.R., F. Cas., F.2d, N.C., Va., H. & J., Howison and 2 more).
